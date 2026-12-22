@@ -1,0 +1,10 @@
+0139 0139-default-400.npz {"patches": 413, "area_cm2_raw": 23.4078, "coverage": 0.1297, "matched_patches": 86, "jump_patches": 0.1395, "jump_area": 0.1674, "off_turn_vertices": 0.0515, "clean_area_cm2": 8.6911}
+0139 0139-default-1000.npz {"patches": 1026, "area_cm2_raw": 56.8645, "coverage": 0.2159, "matched_patches": 204, "jump_patches": 0.1863, "jump_area": 0.209, "off_turn_vertices": 0.0656, "clean_area_cm2": 20.2107}
+0139 0139-default-1600.npz {"patches": 1639, "area_cm2_raw": 86.4907, "coverage": 0.259, "matched_patches": 310, "jump_patches": 0.2, "jump_area": 0.2039, "off_turn_vertices": 0.0661, "clean_area_cm2": 29.4468}
+0139 0139-published-400.npz {"patches": 400, "area_cm2_raw": 79.6083, "coverage": 0.3689, "matched_patches": 149, "jump_patches": 0.3356, "jump_area": 0.3262, "off_turn_vertices": 0.1094, "clean_area_cm2": 24.1222}
+0139 0139-published-1000.npz {"patches": 1000, "area_cm2_raw": 203.6135, "coverage": 0.4904, "matched_patches": 414, "jump_patches": 0.3237, "jump_area": 0.3158, "off_turn_vertices": 0.0961, "clean_area_cm2": 70.4145}0814 0814-default-400.npz {"patches": 412, "area_cm2_raw": 8.1589, "coverage": 0.0314}
+0814 0814-default-1000.npz {"patches": 1002, "area_cm2_raw": 19.4762, "coverage": 0.0462}
+0814 0814-published-400.npz {"patches": 400, "area_cm2_raw": 38.5406, "coverage": 0.1444}
+0814 0814-published-1000.npz {"patches": 1000, "area_cm2_raw": 99.003, "coverage": 0.2071}0268 0268-default-400.npz {"patches": 1, "area_cm2_raw": 0.0079, "coverage": 0.0001}
+0268 0268-default-1000.npz {"patches": 1, "area_cm2_raw": 0.0079, "coverage": 0.0001}
+0268 0268-published-1000.npz {"patches": 107, "area_cm2_raw": 2.6061, "coverage": 0.0019}

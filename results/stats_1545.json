@@ -1,0 +1,62 @@
+{
+ "/w/out/1545_main_https/patches_P": {
+  "patches": 1,
+  "patches_ge_1cm2": 1,
+  "total_cm2": 1.0268540757128848,
+  "median_cm2": 1.0268540757128848,
+  "max_cm2": 1.0268540757128848,
+  "union_cm2": 1.0268540757128848,
+  "vertices": 3200,
+  "near_surface": 0.999375
+ },
+ "/w/out/1545_main_https/patches_T": {
+  "patches": 1039,
+  "patches_ge_1cm2": 0,
+  "total_cm2": 38.20600887057195,
+  "median_cm2": 0.01923414918348715,
+  "max_cm2": 0.552407690974698,
+  "union_cm2": 21.975161604195968,
+  "vertices": 140015,
+  "near_surface": 0.9985358711566618
+ },
+ "/w/out/1545_patch_default/patches_P": {
+  "patches": 1,
+  "patches_ge_1cm2": 1,
+  "total_cm2": 1.0268540757128848,
+  "median_cm2": 1.0268540757128848,
+  "max_cm2": 1.0268540757128848,
+  "union_cm2": 1.0268540757128848,
+  "vertices": 3200,
+  "near_surface": 0.999375
+ },
+ "/w/out/1545_patch_default/patches_T": {
+  "patches": 1039,
+  "patches_ge_1cm2": 0,
+  "total_cm2": 38.20600887057195,
+  "median_cm2": 0.01923414918348715,
+  "max_cm2": 0.552407690974698,
+  "union_cm2": 21.975161604195968,
+  "vertices": 140015,
+  "near_surface": 0.9985358711566618
+ },
+ "/w/out/1545_patch_published/patches_P": {
+  "patches": 22,
+  "patches_ge_1cm2": 20,
+  "total_cm2": 31.967991789896637,
+  "median_cm2": 1.2437900870619947,
+  "max_cm2": 2.641607030040018,
+  "union_cm2": 13.411037645652936,
+  "vertices": 97742,
+  "near_surface": 0.9958769004112868
+ },
+ "/w/out/1545_patch_published/patches_T": {
+  "patches": 1000,
+  "patches_ge_1cm2": 0,
+  "total_cm2": 170.374615047608,
+  "median_cm2": 0.14276750373480457,
+  "max_cm2": 0.7453646377628512,
+  "union_cm2": 94.90542529157018,
+  "vertices": 546626,
+  "near_surface": 0.99443
+ }
+}

@@ -1,0 +1,47 @@
+aws env: 0  ~/.aws: none
+T0_1797953156
+ M scrollprize.org/docs/38_tutorial_spiral.md
+ M spiral-fitting/README.md
+ M spiral-fitting/extract_surface_tracks.py
+ M spiral-fitting/tests/test_extract_surface_tracks.py
+deps_exit=0
+Processing triggers for sgml-base (1.31+nmu1) ...
+Setting up libdbus-1-dev:amd64 (1.16.6-0+deb13u1) ...
+Setting up libavahi-client-dev:amd64 (0.8-16) ...
+DEPS_1797953232
+downloading uv 0.14.0 x86_64-unknown-linux-gnu
+installing to /home/user/.local/bin
+  uv
+  uvx
+everything's installed!
+
+To add $HOME/.local/bin to your PATH, either restart your shell or run:
+
+    source $HOME/.local/bin/env (sh, bash, zsh)
+    source $HOME/.local/bin/env.fish (fish)
+uv_exit=0
+ + wandb==0.28.2
+ + wrapt==2.3.0
+ + xs3d==1.13.0
+ + yarl==1.24.5
+ + zarr==3.3.0
+END_1797954672
+/dev/vdb         19G   13G  6.0G  68% /
+chunks 400 of 400
+extract exit=0 s=190
+packing track store:  64%|██████▍   | 202/315 [00:00<00:00, 505.16keys/s]
+packing track store:  91%|█████████ | 287/315 [00:00<00:00, 620.49keys/s]
+packing track store: 100%|██████████| 315/315 [00:00<00:00, 484.79keys/s]
+wrote packed track store /home/user/t/t.dbm.vctracks: 137860 tracks, 10208346 points
+{"downsample_factor": 2, "z_chunk_depth_h": 2, "z_chunk_stride_h": 8, "yx_chunk_thickness_v": 4, "yx_stride_v": 16}
+crossings exit=0 s=4
+"track_count": 137860
+grow 400 exit=0 s=357 kept=400 discarded=301
+    154 N valid vertices < scaled --min-valid-vertices N at N-vx spacing
+    147 mixed-sheet cell fraction N% >= --max-thick-cell-frac N%
+400 patches
+grow 1000 exit=0 s=893 kept=1000 discarded=753
+    432 N valid vertices < scaled --min-valid-vertices N at N-vx spacing
+    321 mixed-sheet cell fraction N% >= --max-thick-cell-frac N%
+1000 patches
+TRACKS_DONE

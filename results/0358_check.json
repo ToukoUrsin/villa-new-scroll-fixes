@@ -1,0 +1,12 @@
+{
+ "keys_ours": 50,
+ "keys_published": 50,
+ "same_keys": true,
+ "tracks_ours": 268403,
+ "tracks_published": 193666,
+ "points_ours": 17002841,
+ "points_published": 14116190,
+ "points_ratio": 1.204492217800979,
+ "voxels_shared_of_published": 0.9802944849385424,
+ "voxels_shared_of_ours": 0.8135289016050583
+}

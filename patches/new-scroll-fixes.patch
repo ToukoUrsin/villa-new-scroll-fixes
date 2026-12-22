@@ -1,0 +1,363 @@
+diff --git a/scrollprize.org/docs/38_tutorial_spiral.md b/scrollprize.org/docs/38_tutorial_spiral.md
+index 717aacf97..0617f5ad1 100644
+--- a/scrollprize.org/docs/38_tutorial_spiral.md
++++ b/scrollprize.org/docs/38_tutorial_spiral.md
+@@ -102,7 +102,7 @@ cd villa/spiral-fitting
+ uv sync
+ ```
+ 
+-Everything the fit needs is declared in the project's own [`pyproject.toml`](https://github.com/ScrollPrize/villa/blob/main/spiral-fitting/pyproject.toml), `torch` included — on Linux it comes from the CUDA 12.8 wheel index, so there is no separate torch install to get right. `uv sync` also builds the repository's C++ packages: `vc_spiral`, the fit's native helpers, and `vc_reader` and `vc_object_store`, which read the object store the fit takes its inputs from. So the machine needs cmake, a C++ toolchain and their system libraries (Boost, Blosc, OpenCV, OpenSSL, SQLite, zstd and a few more), installed before `uv sync`; VC3D's dependency lists for [Ubuntu](https://github.com/ScrollPrize/villa/blob/main/volume-cartographer/scripts/install_build_deps.sh) and [Homebrew](https://github.com/ScrollPrize/villa/blob/main/volume-cartographer/scripts/build_macos.sh) include them. If `uv` picks Ubuntu's own Python 3.14, also install `python3-dev` for its headers. You no longer need a volume-cartographer Python install.
++Everything the fit needs is declared in the project's own [`pyproject.toml`](https://github.com/ScrollPrize/villa/blob/main/spiral-fitting/pyproject.toml), `torch` included — on Linux it comes from the CUDA 12.8 wheel index, so there is no separate torch install to get right. `uv sync` also builds the repository's C++ packages: `vc_spiral`, the fit's native helpers, and `vc_reader` and `vc_object_store`, which read the object store the fit takes its inputs from. So the machine needs cmake, a C++ toolchain and their system libraries (Boost, Blosc, OpenCV, OpenSSL, SQLite, zstd and a few more), installed before `uv sync`; VC3D's dependency lists for [Ubuntu](https://github.com/ScrollPrize/villa/blob/main/volume-cartographer/scripts/install_build_deps.sh) (run it with the argument `minimal-build`) and [Homebrew](https://github.com/ScrollPrize/villa/blob/main/volume-cartographer/scripts/build_macos.sh) include them. If `uv` picks Ubuntu's own Python 3.14, also install `python3-dev` for its headers. You no longer need a volume-cartographer Python install.
+ 
+ On Windows, `uv sync` also installs `triton-windows`, a community build of Triton, because PyTorch publishes no `triton` wheel there and the fit's fused kernels need one. The first run compiles those kernels once.
+ 
+@@ -145,12 +145,14 @@ Tracks are skeletonized 2D curves through a binarized surface prediction, cut on
+ .venv/bin/python extract_surface_tracks.py \
+     --predictions /path/to/surface-prediction.zarr/0 \
+     --out /path/to/dataset/tracks/<name>.dbm \
+-    --z-min 4000 --z-max 17000
++    --z-min 4000 --z-max 17000 --preset published
+ ```
+ 
++`--predictions` also takes the `s3://vesuvius-challenge-open-data/...` address from step 1, with `/0` appended; no AWS account is needed. Do this only with a supported NVIDIA GPU: the CPU skeletonizer fetches the same chunks again for every slab, so copy the array to disk first. `--preset published` cuts the slabs as densely as in the published tracks (`--downsample-factor 2 --z-depth 2 --z-stride 8 --yx-thickness 4 --yx-stride 16`). Without it the script uses a sparser layout, which is faster but leaves few crossings for the graph patches below to grow across.
++
+ With a supported NVIDIA GPU (Linux x86-64, compute capability ≥ 8.0) this uses a fast GPU backend — a 4000-slice range takes seconds on a few H100s — and otherwise falls back to a much slower CPU skeletonizer (`--backend`, `--gpus` to choose). It also writes the packed `<name>.dbm.vctracks/` store the fit loads fastest. Runs resume: slabs already in the database are skipped.
+ 
+-**3. Optionally, cache the track crossings** (the fit otherwise computes them in memory):
++**3. Cache the track crossings.** The graph patches below need this file; a fit does not (it computes its crossings itself):
+ 
+ ```bash
+ .venv/bin/python build_track_crossings.py /path/to/dataset/tracks/<name>.dbm
+@@ -229,7 +231,7 @@ Generating it takes a winding model and an existing spiral fit, since the rays a
+ hf download scrollprize/winding_model_9um ckpt_final.pth config.json --local-dir models/winding_model_9um
+ ```
+ 
+-It was trained on ~9.6 µm volumes (2.4 µm scans at pyramid level `2`) from PHerc. 0139, PHerc. 1667 and PHerc. Paris 4, so run it on a volume at roughly that resolution. The tools live in [`vesuvius/src/vesuvius/neural_tracing/winding_models`](https://github.com/ScrollPrize/villa/tree/main/vesuvius/src/vesuvius/neural_tracing/winding_models) and run from a vesuvius environment.
++It was trained on ~9.6 µm volumes (2.4 µm scans at pyramid level `2`) from PHerc. 0139, PHerc. 1667 and PHerc. Paris 4, so run it on a volume at roughly that resolution. The tools live in [`vesuvius/src/vesuvius/neural_tracing/winding_models/legacy/winding_model_9um`](https://github.com/ScrollPrize/villa/tree/main/vesuvius/src/vesuvius/neural_tracing/winding_models/legacy/winding_model_9um); run them from that folder in a vesuvius environment.
+ 
+ **1. Run the winding model along the fit**, writing a native phase cache:
+ 
+@@ -251,7 +253,7 @@ python export_spiral_supervision.py winding_native_phase.zarr \
+     /path/to/dataset/winding_inference --workers 32
+ ```
+ 
+-The export is restartable, refuses to overwrite an existing store, and `--validate /path/to/dataset/winding_inference` checks a finished one. [`NATIVE_PHASE_CACHE.md`](https://github.com/ScrollPrize/villa/blob/main/vesuvius/src/vesuvius/neural_tracing/winding_models/NATIVE_PHASE_CACHE.md) documents both steps and the store format.
++The export is restartable, refuses to overwrite an existing store, and `--validate /path/to/dataset/winding_inference` checks a finished one. [`NATIVE_PHASE_CACHE.md`](https://github.com/ScrollPrize/villa/blob/main/vesuvius/src/vesuvius/neural_tracing/winding_models/legacy/winding_model_9um/NATIVE_PHASE_CACHE.md) documents both steps and the store format.
+ 
+ **Without the cache.** If the compact store is all you need, replace `--native-phase-only` with `--spiral-supervision-only` and give the store directory as the output; step 2 is then skipped:
+ 
+@@ -266,7 +268,7 @@ python infer_winding_volume.py \
+ 
+ Each slab's centre ray is decoded in memory by the exporter's own code, so the store holds the same arrays that steps 1 and 2 produce from the same model output, without the cache on disk. An interrupted run resumes from `winding_inference.partial` when you repeat the command. Keep the cache if you also want the `--phase-cache` reconstructions (points, winding volume, `crossing_prob`).
+ 
+-To train your own winding model, run `train_winding_model.py <config.json>` on volumes paired with existing segments or spiral fits; the published model's `config.json` is a working example.
++The training script of this model, `train_winding_model.py`, is no longer on `main`; the [last commit that has it](https://github.com/ScrollPrize/villa/tree/c7de81c8636873ab51e2d16b2b1bedc640914077/vesuvius/src/vesuvius/neural_tracing/winding_models) is of December 2026. Run it with a `<config.json>` on volumes paired with existing segments or spiral fits; the published model's `config.json` is a working example.
+ 
+ #### Configure
+ 
+diff --git a/spiral-fitting/README.md b/spiral-fitting/README.md
+index 1eb348495..22b824420 100644
+--- a/spiral-fitting/README.md
++++ b/spiral-fitting/README.md
+@@ -1624,11 +1624,22 @@ python extract_surface_tracks.py \
+     --z-min 10900 --z-max 11300
+ ```
+ 
++The tracks published under
++[`spiral_datasets`](https://dl.ash2txt.org/datasets/spiral_datasets/) were cut
++more densely: max-pooled by 2, ribbons 2 deep every 8 voxels, vertical slabs
++every 16 voxels. Add `--preset published` for that layout, for example when the
++tracks are meant for `grow_track_graph.py`. `--downsample-factor`, `--z-depth`,
++`--z-stride`, `--yx-thickness` and `--yx-stride` set the values one by one. The
++layout is recorded beside the DBM (`<name>.dbm.slab_layout.json`), and a DBM
++resumes only with the layout it was started with.
++
+ Every option defaults to the configuration at the top of the script, which
+-also holds the slab geometry, the size thresholds and `path_mode`. Its two
++also holds the size thresholds and `path_mode`. Its two
+ paths are placeholders: the script stops with an error until they are set or
+ passed as `--predictions` and `--out`. `--predictions` takes a local path or a
+-URL such as `s3://...`, opened with `open_zarr` from `../vesuvius/src`; the GPU
++URL. The open-data bucket (`s3://vesuvius-challenge-open-data/...`) needs no AWS
++credentials; other `s3://` buckets are read with the environment's. The CPU
++backend fetches remote chunks again for every slab, so give it a local copy. The GPU
+ backend reads a local zarr v2 array in the layout of the surface predictions
+ (uint8, blosc, `/` chunk keys) straight from its chunk files instead. The z
+ range is half-open (`[z-min, z-max)`).
+@@ -1826,9 +1837,9 @@ and optimisation then does no inference-store filesystem I/O. The default
+ (`sample_count_winding_model_density_pairs`). The independent Lasagna normal
+ and native minimum-spacing losses remain available alongside it.
+ 
+-The compact store is created by the Vesuvius winding-model
+-`export_spiral_supervision.py` tool; see its `NATIVE_PHASE_CACHE.md` for the
+-exact export command and format.
++The compact store is created by `export_spiral_supervision.py` in
++`vesuvius/src/vesuvius/neural_tracing/winding_models/legacy/winding_model_9um`;
++see `NATIVE_PHASE_CACHE.md` there for the exact export command and format.
+ 
+ For a headless fit, name the artifact in the input manifest (`--inputs`) and
+ select inference mode (plus any independently disabled losses) through
+diff --git a/spiral-fitting/extract_surface_tracks.py b/spiral-fitting/extract_surface_tracks.py
+index 39192663e..1cb069c66 100644
+--- a/spiral-fitting/extract_surface_tracks.py
++++ b/spiral-fitting/extract_surface_tracks.py
+@@ -34,9 +34,10 @@ Example:
+     python spiral-fitting/extract_surface_tracks.py \\
+         --predictions /path/to/<surface-predictions>.zarr/0 \\
+         --out /path/to/<dataset>/tracks/<name>.dbm \\
+-        --z-min 10900 --z-max 11300 --gpus 0,1
++        --z-min 10900 --z-max 11300 --preset published --gpus 0,1
+ 
+-Options default to the configuration at the top of this file.
++Options default to the configuration at the top of this file. The published tracks were cut
++more densely than those defaults; ``--preset published`` selects their slab layout.
+ """
+ 
+ from __future__ import annotations
+@@ -44,6 +45,7 @@ from __future__ import annotations
+ import argparse
+ import dbm
+ import importlib.util
++import json
+ import os
+ import pickle
+ import re
+@@ -72,14 +74,33 @@ kimimaro_parallel = 8  # CPU backend: Kimimaro processes per slab
+ BACKENDS = ('auto', 'gpu', 'cpu')
+ # An unfilled placeholder such as '<bucket>' in a configured path.
+ _PLACEHOLDER = re.compile(r'<[^<>/]+>')
++# The public bucket, read without credentials (as vc_reader reads it), whatever keys there are.
++_OPEN_DATA = 's3://vesuvius-challenge-open-data/'
++
++# The slab layout: the settings above that place and pool the slabs, with their options.
++LAYOUT_OPTIONS = {
++    'downsample_factor': '--downsample-factor',
++    'z_chunk_depth_h': '--z-depth',
++    'z_chunk_stride_h': '--z-stride',
++    'yx_chunk_thickness_v': '--yx-thickness',
++    'yx_stride_v': '--yx-stride',
++}
++# 'published': the settings in the *.extract.json files beside the published tracks
++# (https://dl.ash2txt.org/datasets/spiral_datasets/).
++PRESETS = {
++    'published': dict(downsample_factor=2, z_chunk_depth_h=2, z_chunk_stride_h=8,
++                      yx_chunk_thickness_v=4, yx_stride_v=16),
++}
+ 
+ 
+ def open_predictions(path):
+     """Open the predictions array read-only with zarr: a local path, an http(s) URL, or an
+-    s3:// URL read with the environment's AWS credentials."""
++    s3:// URL. The open-data bucket is read anonymously, other buckets with the environment's
++    AWS credentials."""
+     import zarr
+     if path.startswith('s3://'):
+-        return zarr.open_array(path, mode='r', storage_options={'anon': False})
++        return zarr.open_array(
++            path, mode='r', storage_options={'anon': path.startswith(_OPEN_DATA)})
+     if path.startswith(('http://', 'https://')):
+         return zarr.open_array(path, mode='r', storage_options={})
+     return zarr.open_array(path, mode='r')
+@@ -480,6 +501,32 @@ def check_downsample_factor(tracks_dbm_path, factor):
+     os.replace(record + '.tmp', record)
+ 
+ 
++def check_slab_layout(tracks_dbm_path, layout, default_layout):
++    """Record the slab layout of a new DBM, or refuse to resume one written with another. A DBM
++    without a record is from before the layout could be chosen, so it has the default one."""
++    record = tracks_dbm_path + '.slab_layout.json'
++    with dbm.open(tracks_dbm_path, 'c') as tracks_db:
++        resuming = bool(tracks_db.keys())
++    if resuming:
++        try:
++            with open(record) as f:
++                written = json.load(f)
++        except FileNotFoundError:
++            # its factor has been checked by check_downsample_factor
++            written = dict(default_layout, downsample_factor=layout['downsample_factor'])
++        if written != layout:
++            raise SystemExit(f'{tracks_dbm_path} holds slabs extracted with '
++                             f'{_layout_text(written)}; resume it with those or pass a new --out')
++        return
++    with open(record + '.tmp', 'w') as f:
++        json.dump(layout, f)
++    os.replace(record + '.tmp', record)
++
++
++def _layout_text(layout):
++    return ' '.join(f'{LAYOUT_OPTIONS[name]} {value}' for name, value in layout.items())
++
++
+ def parse_args(argv=None):
+     from runners.run_single import parse_gpu_ids
+ 
+@@ -502,11 +549,23 @@ def parse_args(argv=None):
+         help='z voxel where the extraction ends, exclusive (default: %(default)s)',
+     )
+     parser.add_argument(
+-        '--downsample-factor', metavar='N', type=int, default=downsample_factor,
+-        help='max-pool factor applied to the labelled components before skeletonizing; '
+-             'use 1 when neighbouring sheets are only a few voxels apart. An existing DBM '
+-             'resumes only with the factor it was written with (default: %(default)s)',
++        '--preset', choices=sorted(PRESETS),
++        help='slab layout: "published" is that of the published tracks '
++             f'({_layout_text(PRESETS["published"])}). The options below override it',
+     )
++    for name, text in (
++            ('downsample_factor',
++             'max-pool factor applied to the labelled components before skeletonizing; '
++             'use 1 when neighbouring sheets are only a few voxels apart'),
++            ('z_chunk_depth_h', 'thickness of the horizontal ribbons, in voxels'),
++            ('z_chunk_stride_h', 'z distance between horizontal ribbons, in voxels'),
++            ('yx_chunk_thickness_v', 'thickness of the vertical slabs, in voxels'),
++            ('yx_stride_v', 'distance between vertical slabs, in voxels')):
++        parser.add_argument(
++            LAYOUT_OPTIONS[name], dest=name, metavar='N', type=int,
++            help=f'{text}. An existing DBM resumes only with the value it was written with '
++                 f'(default: {globals()[name]})',
++        )
+     parser.add_argument(
+         '--backend', choices=BACKENDS, default=skeleton_backend,
+         help='Brook on NVIDIA GPUs, Kimimaro on the CPU, or auto: the GPU backend '
+@@ -544,13 +603,19 @@ def parse_args(argv=None):
+                 f'{option} or set {name} at the top of extract_surface_tracks.py')
+     if args.z_min < 0 or args.z_min >= args.z_max:
+         parser.error('--z-min must be non-negative and less than --z-max')
++    preset = PRESETS.get(args.preset, {})
++    for name in LAYOUT_OPTIONS:
++        if getattr(args, name) is None:
++            setattr(args, name, preset.get(name, globals()[name]))
++    if args.z_chunk_stride_h < 1 or args.yx_stride_v < 1:
++        parser.error('--z-stride and --yx-stride must be at least 1')
+     # Otherwise horizontal and vertical tracks are sampled on mostly disjoint grids.
+     ds = args.downsample_factor
+-    if (not 1 <= ds <= min(z_chunk_depth_h, yx_chunk_thickness_v)
+-            or z_chunk_stride_h % ds or yx_stride_v % ds):
++    if (not 1 <= ds <= min(args.z_chunk_depth_h, args.yx_chunk_thickness_v)
++            or args.z_chunk_stride_h % ds or args.yx_stride_v % ds):
+         parser.error(f'--downsample-factor must be at most the slab thickness '
+-                     f'({min(z_chunk_depth_h, yx_chunk_thickness_v)}) and divide the slab '
+-                     f'strides ({z_chunk_stride_h} and {yx_stride_v})')
++                     f'({min(args.z_chunk_depth_h, args.yx_chunk_thickness_v)}) and divide the '
++                     f'slab strides ({args.z_chunk_stride_h} and {args.yx_stride_v})')
+     if args.backend == 'cpu' and args.gpus is not None:
+         parser.error('--gpus applies to the GPU backend only, not to --backend cpu')
+     cpu_opts = ('slab_workers', 'kimimaro_parallel')
+@@ -566,16 +631,19 @@ def parse_args(argv=None):
+ 
+ 
+ def main(argv=None):
+-    # The slab functions above read the z range and downsample factor from the module configuration.
+-    global z_min, z_max, downsample_factor, slab_workers, kimimaro_parallel
++    # The slab functions above read the z range and slab layout from the module configuration.
++    global z_min, z_max, slab_workers, kimimaro_parallel
+     args = parse_args(argv)
+     z_min, z_max = args.z_min, args.z_max
+-    downsample_factor = args.downsample_factor
++    default_layout = {name: globals()[name] for name in LAYOUT_OPTIONS}
++    layout = {name: getattr(args, name) for name in LAYOUT_OPTIONS}
++    globals().update(layout)
+     slab_workers, kimimaro_parallel = args.slab_workers, args.kimimaro_parallel
+ 
+     backend = select_backend(args.backend, gpus=args.gpus)
+     os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)
+     check_downsample_factor(args.out, args.downsample_factor)
++    check_slab_layout(args.out, layout, default_layout)
+     if backend == 'gpu':
+         run_gpu(args.predictions, args.out, gpus=args.gpus)
+     else:
+diff --git a/spiral-fitting/tests/test_extract_surface_tracks.py b/spiral-fitting/tests/test_extract_surface_tracks.py
+index f9f3e8ba7..4dfa28512 100644
+--- a/spiral-fitting/tests/test_extract_surface_tracks.py
++++ b/spiral-fitting/tests/test_extract_surface_tracks.py
+@@ -356,6 +356,90 @@ def test_resume_with_another_downsample_factor_is_rejected(tmp_path):
+         est.check_downsample_factor(out, 1)
+ 
+ 
++@pytest.mark.parametrize('path, anonymous', [
++    ('s3://vesuvius-challenge-open-data/PHerc1545/predictions.zarr/0', True),
++    ('s3://vesuvius-challenge-open-data-private/predictions.zarr/0', False),
++    ('s3://my-bucket/vesuvius-challenge-open-data/predictions.zarr/0', False),
++])
++def test_only_the_open_data_bucket_is_read_anonymously(monkeypatch, path, anonymous):
++    zarr = pytest.importorskip('zarr')
++    opened = []
++    monkeypatch.setattr(zarr, 'open_array', lambda *args, **kwargs: opened.append((args, kwargs)))
++    est.open_predictions(path)
++    assert opened == [((path,), dict(mode='r', storage_options={'anon': anonymous}))]
++
++
++_LAYOUT = ('downsample_factor', 'z_chunk_depth_h', 'z_chunk_stride_h', 'yx_chunk_thickness_v',
++           'yx_stride_v')
++
++
++def _keep_layout(monkeypatch):
++    # main() sets the z range and slab layout of the module; restore them after the test
++    for name in ('z_min', 'z_max', *_LAYOUT):
++        monkeypatch.setattr(est, name, getattr(est, name))
++
++
++def test_slab_layout_reaches_the_backend(monkeypatch, tmp_path):
++    _keep_layout(monkeypatch)
++    monkeypatch.setattr(est, 'select_backend', lambda requested, gpus=None: 'gpu')
++    runs = []
++    monkeypatch.setattr(est, 'run_gpu', lambda *args, gpus=None: runs.append(est.geometry()))
++    default = est.geometry()
++
++    def layout(name, *options):
++        est.main(['--predictions', 'p.zarr', '--out', str(tmp_path / name), '--no-packed-store',
++                  *options])
++        return runs.pop()
++
++    assert layout('default.dbm') == default
++    published = dict(default, downsample_factor=2, z_chunk_depth_h=2, z_chunk_stride_h=8,
++                     yx_chunk_thickness_v=4, yx_stride_v=16)
++    assert layout('published.dbm', '--preset', 'published') == published
++    assert layout('mixed.dbm', '--yx-stride', '32', '--preset', 'published') == dict(
++        published, yx_stride_v=32)
++    assert layout('options.dbm', '--downsample-factor', '1', '--z-depth', '3', '--z-stride', '5',
++                  '--yx-thickness', '2', '--yx-stride', '7') == dict(
++        default, downsample_factor=1, z_chunk_depth_h=3, z_chunk_stride_h=5,
++        yx_chunk_thickness_v=2, yx_stride_v=7)
++
++
++@pytest.mark.parametrize('options', [
++    ['--z-depth', '2'], ['--yx-thickness', '3'], ['--z-stride', '6'], ['--yx-stride', '0'],
++    ['--preset', 'published', '--downsample-factor', '4'],
++])
++def test_slab_layout_off_the_downsample_grid_is_rejected(capsys, options):
++    with pytest.raises(SystemExit):
++        est.parse_args(['--predictions', 'p.zarr', '--out', 't.dbm', *options])
++    assert 'must be at' in capsys.readouterr().err  # not "unrecognized arguments"
++
++
++def test_resume_with_another_slab_layout_is_rejected(monkeypatch, tmp_path):
++    _keep_layout(monkeypatch)
++    monkeypatch.setattr(est, 'select_backend', lambda requested, gpus=None: 'cpu')
++    out = str(tmp_path / 't.dbm')
++
++    def run_cpu(predictions, path):
++        with dbm.open(path, 'w') as database:
++            database['h:0'] = pickle.dumps([])
++    monkeypatch.setattr(est, 'run_cpu', run_cpu)
++    command = ['--predictions', 'p.zarr', '--out', out, '--no-packed-store', '--backend', 'cpu']
++    default_layout = {name: getattr(est, name) for name in _LAYOUT}
++
++    def main(*options):
++        for name, value in default_layout.items():  # as in a new process
++            monkeypatch.setattr(est, name, value)
++        est.main([*command, *options])
++    main('--yx-stride', '32')
++    main('--yx-stride', '32')
++    with pytest.raises(SystemExit, match='--yx-stride 32'):
++        main('--yx-stride', '16')
++    # a DBM from before the record existed has the default layout
++    os.remove(out + '.slab_layout.json')
++    main()
++    with pytest.raises(SystemExit, match=f'--yx-stride {default_layout["yx_stride_v"]}'):
++        main('--yx-stride', '16')
++
++
+ def test_gpus_with_cpu_backend_is_rejected(capsys):
+     with pytest.raises(SystemExit):
+         est.parse_args(['--predictions', 'p.zarr', '--out', 't.dbm', '--backend', 'cpu',

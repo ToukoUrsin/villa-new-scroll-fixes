@@ -1,0 +1,49 @@
+aws variables in the environment: 0; ~/.aws: none
+commit adbc99aab diff e3b0c44298fc  options: 
+extract exit=1 s=8.114507050
+  File "/w/villa/spiral-fitting/.venv/lib/python3.14/site-packages/botocore/auth.py", line 429, in add_auth
+    raise NoCredentialsError()
+botocore.exceptions.NoCredentialsError: Unable to locate credentials
+commit adbc99aab diff e3b0c44298fc  options: 
+extract exit=0 s=123.500732290
+crossings exit=0 s=7.271977374
+grow_P exit=2 seeds=128 patches=1 s=44.504528323
+grow_T exit=0 patches=1039 s=184.481186998
+BAND_DONE
+commit adbc99aab diff 87b418ecae3a  options: 
+extract exit=0 s=112.478321264
+crossings exit=0 s=3.040154983
+grow_P exit=2 seeds=128 patches=1 s=14.600496986
+grow_T exit=0 patches=1039 s=92.988109389
+BAND_DONE
+commit adbc99aab diff 87b418ecae3a  options: --preset published
+extract exit=0 s=105.621837938
+crossings exit=0 s=7.218556523
+grow_P exit=2 seeds=128 patches=22 s=140.443566149
+grow_T exit=0 patches=1000 s=385.833812064
+BAND_DONE
+commit adbc99aab diff 87b418ecae3a  options: 
+extract exit=0 s=61.772762697
+crossings exit=0 s=2.931747477
+grow_P exit=2 seeds=128 patches=0 s=14.218642517
+grow_T exit=0 patches=1027 s=79.877629963
+BAND_DONE
+commit adbc99aab diff 87b418ecae3a  options: --preset published
+extract exit=0 s=102.093485962
+crossings exit=0 s=8.616732043
+grow_P exit=2 seeds=128 patches=23 s=112.826747850
+grow_T exit=0 patches=1000 s=308.914819685
+BAND_DONE
+commit adbc99aab diff 87b418ecae3a  options: 
+extract exit=0 s=90.412139955
+crossings exit=0 s=4.998566934
+grow_P exit=2 seeds=128 patches=0 s=32.315840514
+grow_T exit=0 patches=1033 s=212.322406225
+BAND_DONE
+commit adbc99aab diff 87b418ecae3a  options: --preset published
+extract exit=0 s=121.351246562
+crossings exit=0 s=8.171939545
+grow_P exit=2 seeds=128 patches=12 s=129.688232831
+grow_T exit=0 patches=1000 s=358.954345903
+BAND_DONE
+ALL_TRACKS_DONE

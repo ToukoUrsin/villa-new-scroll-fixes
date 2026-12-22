@@ -1,0 +1,5 @@
+0139-default-400.npz {'one turn': (74, 'median vertices', 398, 'coverage', 0.0509), 'jumps': (12, 'median vertices', 508, 'coverage', 0.011)}
+0139-default-1000.npz {'one turn': (166, 'median vertices', 398, 'coverage', 0.0858), 'jumps': (38, 'median vertices', 497, 'coverage', 0.0204)}
+0139-default-1600.npz {'one turn': (248, 'median vertices', 395, 'coverage', 0.1029), 'jumps': (62, 'median vertices', 400, 'coverage', 0.0295)}
+0139-published-400.npz {'one turn': (99, 'median vertices', 813, 'coverage', 0.1276), 'jumps': (50, 'median vertices', 760, 'coverage', 0.0717)}
+0139-published-1000.npz {'one turn': (280, 'median vertices', 862, 'coverage', 0.2101), 'jumps': (134, 'median vertices', 799, 'coverage', 0.1153)}

@@ -1,0 +1,255 @@
+seed 983694 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Qc Qbb Qt Q12 Qz
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 870966816  delaunay  Qcoplanar-keep  Qbbound-last  Qtriangulate
+  Q12-allow-wide  Qz-infinity-point  _pre-merge  _zero-centrum  Qinterior-keep
+  Pgood  _max-width 2.4e+02  Error-roundoff 1.7e-13  _one-merge 1.2e-12
+  Visible-distance 3.3e-13  U-max-coplanar 3.3e-13  Width-outside 6.6e-13
+  _wide-facet 2e-12  _maxoutside 1.3e-12
+
+seed 942388 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Qbb Qz Qc Q12 Qt
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 870966816  delaunay  Qbbound-last  Qz-infinity-point  Qcoplanar-keep
+  Q12-allow-wide  Qtriangulate  _pre-merge  _zero-centrum  Qinterior-keep
+  Pgood  _max-width 5.5e+02  Error-roundoff 3.8e-13  _one-merge 2.7e-12
+  Visible-distance 7.7e-13  U-max-coplanar 7.7e-13  Width-outside 1.5e-12
+  _wide-facet 4.6e-12  _maxoutside 3.1e-12
+
+seed 655057 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Qz Q12 Qbb Qc Qt
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 870966816  delaunay  Qz-infinity-point  Q12-allow-wide  Qbbound-last
+  Qcoplanar-keep  Qtriangulate  _pre-merge  _zero-centrum  Qinterior-keep
+  Pgood  _max-width 7.2e+02  Error-roundoff 5e-13  _one-merge 3.5e-12
+  Visible-distance 1e-12  U-max-coplanar 1e-12  Width-outside 2e-12
+  _wide-facet 6e-12  _maxoutside 4e-12
+
+seed 15543 discarded: 0.031308 cm² < --min-size 1.000000 cm²
+seed 285163 discarded: 0.072811 cm² < --min-size 1.000000 cm²
+seed 697458 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Qc Q12 Qt Qbb Qz
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 871000430  delaunay  Qcoplanar-keep  Q12-allow-wide  Qtriangulate
+  Qbbound-last  Qz-infinity-point  _pre-merge  _zero-centrum  Qinterior-keep
+  Pgood  _max-width 1.3e+03  Error-roundoff 8.7e-13  _one-merge 6.1e-12
+  Visible-distance 1.7e-12  U-max-coplanar 1.7e-12  Width-outside 3.5e-12
+  _wide-facet 1e-11  _maxoutside 7e-12
+
+seed 412814 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Qc Q12 Qt Qbb Qz
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 871000430  delaunay  Qcoplanar-keep  Q12-allow-wide  Qtriangulate
+  Qbbound-last  Qz-infinity-point  _pre-merge  _zero-centrum  Qinterior-keep
+  Pgood  _max-width 9.1e+02  Error-roundoff 6.3e-13  _one-merge 4.4e-12
+  Visible-distance 1.3e-12  U-max-coplanar 1.3e-12  Width-outside 2.5e-12
+  _wide-facet 7.6e-12  _maxoutside 5.1e-12
+
+seed 50561 discarded: 0.115228 cm² < --min-size 1.000000 cm²
+seed 162244 discarded: mixed-sheet cell fraction 12.82% >= --max-thick-cell-frac 5.00%
+seed 317433 discarded: mixed-sheet cell fraction 5.07% >= --max-thick-cell-frac 5.00%
+seed 395553 discarded: 0.476224 cm² < --min-size 1.000000 cm²
+seed 52761 discarded: 0.277052 cm² < --min-size 1.000000 cm²
+seed 287427 discarded: 0.080650 cm² < --min-size 1.000000 cm²
+seed 219263 discarded: 0.500521 cm² < --min-size 1.000000 cm²
+seed 171837 discarded: mixed-sheet cell fraction 16.35% >= --max-thick-cell-frac 5.00%
+seed 90169 discarded: 0.584971 cm² < --min-size 1.000000 cm²
+seed 50471 discarded: 0.137978 cm² < --min-size 1.000000 cm²
+seed 403386 discarded: 0.471956 cm² < --min-size 1.000000 cm²
+seed 293171 discarded: 0.423975 cm² < --min-size 1.000000 cm²
+seed 701510 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Q12 Qc Qz Qt Qbb
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 871134886  delaunay  Q12-allow-wide  Qcoplanar-keep  Qz-infinity-point
+  Qtriangulate  Qbbound-last  _pre-merge  _zero-centrum  Qinterior-keep  Pgood
+  _max-width 4.2e+02  Error-roundoff 2.9e-13  _one-merge 2.1e-12
+  Visible-distance 5.9e-13  U-max-coplanar 5.9e-13  Width-outside 1.2e-12
+  _wide-facet 3.5e-12  _maxoutside 2.4e-12
+
+seed 106094 discarded: 0.354761 cm² < --min-size 1.000000 cm²
+seed 21488 discarded: 0.106858 cm² < --min-size 1.000000 cm²
+seed 293671 discarded: mixed-sheet cell fraction 15.81% >= --max-thick-cell-frac 5.00%
+seed 190034 discarded: mixed-sheet cell fraction 16.10% >= --max-thick-cell-frac 5.00%
+seed 572848 discarded: mixed-sheet cell fraction 17.07% >= --max-thick-cell-frac 5.00%
+seed 26269 discarded: mixed-sheet cell fraction 12.30% >= --max-thick-cell-frac 5.00%
+seed 581340 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Qbb Qt Qz Qc Q12
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 871168500  delaunay  Qbbound-last  Qtriangulate  Qz-infinity-point
+  Qcoplanar-keep  Q12-allow-wide  _pre-merge  _zero-centrum  Qinterior-keep
+  Pgood  _max-width 9e+02  Error-roundoff 6.3e-13  _one-merge 4.4e-12
+  Visible-distance 1.3e-12  U-max-coplanar 1.3e-12  Width-outside 2.5e-12
+  _wide-facet 7.5e-12  _maxoutside 5e-12
+
+seed 723258 discarded: 0.131666 cm² < --min-size 1.000000 cm²
+seed 561576 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Qbb Qc Qz Q12 Qt
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 871168500  delaunay  Qbbound-last  Qcoplanar-keep  Qz-infinity-point
+  Q12-allow-wide  Qtriangulate  _pre-merge  _zero-centrum  Qinterior-keep
+  Pgood  _max-width 4.1e+02  Error-roundoff 3.1e-13  _one-merge 2.2e-12
+  Visible-distance 6.3e-13  U-max-coplanar 6.3e-13  Width-outside 1.3e-12
+  _wide-facet 3.8e-12  _maxoutside 2.5e-12
+
+seed 134611 discarded: mixed-sheet cell fraction 17.95% >= --max-thick-cell-frac 5.00%
+seed 200612 discarded: mixed-sheet cell fraction 8.71% >= --max-thick-cell-frac 5.00%
+seed 39252 discarded: mixed-sheet cell fraction 8.38% >= --max-thick-cell-frac 5.00%
+seed 652837 discarded: 0.598885 cm² < --min-size 1.000000 cm²
+seed 306620 discarded: mixed-sheet cell fraction 8.49% >= --max-thick-cell-frac 5.00%
+seed 560244 discarded: mixed-sheet cell fraction 26.46% >= --max-thick-cell-frac 5.00%
+seed 247044 discarded: 0.123840 cm² < --min-size 1.000000 cm²
+seed 36616 discarded: mixed-sheet cell fraction 13.23% >= --max-thick-cell-frac 5.00%
+seed 99699 discarded: mixed-sheet cell fraction 17.33% >= --max-thick-cell-frac 5.00%
+[1/128] wrote /w/out/1218_patch_published/patches_P/band-seed129453-20261222-140128-008.tifxyz tracks=518 valid=67690 area=1.102058cm² secs=15.5
+seed 357344 discarded: 0.182105 cm² < --min-size 1.000000 cm²
+seed 53514 discarded: 0.880194 cm² < --min-size 1.000000 cm²
+seed 265716 discarded: 0.692558 cm² < --min-size 1.000000 cm²
+[2/128] wrote /w/out/1218_patch_published/patches_P/band-seed189696-20261222-140131-599.tifxyz tracks=473 valid=76247 area=1.234971cm² secs=17.4
+seed 23916 discarded: 0.707478 cm² < --min-size 1.000000 cm²
+seed 267811 discarded: mixed-sheet cell fraction 17.30% >= --max-thick-cell-frac 5.00%
+seed 166846 discarded: 0.562801 cm² < --min-size 1.000000 cm²
+[3/128] wrote /w/out/1218_patch_published/patches_P/band-seed187186-20261222-140128-418.tifxyz tracks=696 valid=108619 area=1.708071cm² secs=25.1
+seed 505939 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Qt Qbb Qc Q12 Qz
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 871538254  delaunay  Qtriangulate  Qbbound-last  Qcoplanar-keep
+  Q12-allow-wide  Qz-infinity-point  _pre-merge  _zero-centrum  Qinterior-keep
+  Pgood  _max-width 6.1e+02  Error-roundoff 4.6e-13  _one-merge 3.2e-12
+  Visible-distance 9.2e-13  U-max-coplanar 9.2e-13  Width-outside 1.8e-12
+  _wide-facet 5.5e-12  _maxoutside 3.7e-12
+
+seed 40984 discarded: mixed-sheet cell fraction 6.63% >= --max-thick-cell-frac 5.00%
+seed 247621 discarded: 0.639695 cm² < --min-size 1.000000 cm²
+seed 157055 discarded: mixed-sheet cell fraction 20.07% >= --max-thick-cell-frac 5.00%
+seed 209296 discarded: mixed-sheet cell fraction 6.37% >= --max-thick-cell-frac 5.00%
+seed 393739 discarded: 0.481520 cm² < --min-size 1.000000 cm²
+seed 983710 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Qbb Qz Qc Q12 Qt
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 871639096  delaunay  Qbbound-last  Qz-infinity-point  Qcoplanar-keep
+  Q12-allow-wide  Qtriangulate  _pre-merge  _zero-centrum  Qinterior-keep
+  Pgood  _max-width 8e+02  Error-roundoff 5.6e-13  _one-merge 3.9e-12
+  Visible-distance 1.1e-12  U-max-coplanar 1.1e-12  Width-outside 2.2e-12
+  _wide-facet 6.7e-12  _maxoutside 4.5e-12
+
+seed 284359 discarded: 0.467873 cm² < --min-size 1.000000 cm²
+[4/128] wrote /w/out/1218_patch_published/patches_P/band-seed174599-20261222-140129-219.tifxyz tracks=1201 valid=120570 area=1.732576cm² secs=32.6
+seed 71310 discarded: mixed-sheet cell fraction 15.67% >= --max-thick-cell-frac 5.00%
+seed 76535 discarded: mixed-sheet cell fraction 17.41% >= --max-thick-cell-frac 5.00%
+seed 251584 discarded: 0.980528 cm² < --min-size 1.000000 cm²
+seed 44745 discarded: mixed-sheet cell fraction 11.49% >= --max-thick-cell-frac 5.00%
+[5/128] wrote /w/out/1218_patch_published/patches_P/band-seed97475-20261222-140143-484.tifxyz tracks=656 valid=85466 area=1.431398cm² secs=21.7
+seed 24739 discarded: mixed-sheet cell fraction 24.40% >= --max-thick-cell-frac 5.00%
+seed 264384 discarded: 0.278819 cm² < --min-size 1.000000 cm²
+[6/128] wrote /w/out/1218_patch_published/patches_P/band-seed59279-20261222-140152-783.tifxyz tracks=641 valid=67582 area=1.086786cm² secs=15.2
+seed 241765 discarded: mixed-sheet cell fraction 31.42% >= --max-thick-cell-frac 5.00%
+seed 9795 discarded: 0.342430 cm² < --min-size 1.000000 cm²
+seed 360110 discarded: mixed-sheet cell fraction 11.70% >= --max-thick-cell-frac 5.00%
+seed 267131 discarded: mixed-sheet cell fraction 23.19% >= --max-thick-cell-frac 5.00%
+seed 543258 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Qt Q12 Qc Qbb Qz
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 871857587  delaunay  Qtriangulate  Q12-allow-wide  Qcoplanar-keep
+  Qbbound-last  Qz-infinity-point  _pre-merge  _zero-centrum  Qinterior-keep
+  Pgood  _max-width 7.2e+02  Error-roundoff 5e-13  _one-merge 3.5e-12
+  Visible-distance 1e-12  U-max-coplanar 1e-12  Width-outside 2e-12
+  _wide-facet 6e-12  _maxoutside 4e-12
+
+[7/128] wrote /w/out/1218_patch_published/patches_P/band-seed116615-20261222-140157-804.tifxyz tracks=492 valid=71984 area=1.111956cm² secs=15.8
+seed 192133 discarded: mixed-sheet cell fraction 19.27% >= --max-thick-cell-frac 5.00%
+seed 407152 discarded: 0.643791 cm² < --min-size 1.000000 cm²
+seed 10336 discarded: mixed-sheet cell fraction 10.78% >= --max-thick-cell-frac 5.00%
+seed 79277 discarded: 0.500683 cm² < --min-size 1.000000 cm²
+seed 662648 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Qbb Qz Qc Q12 Qt
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 871908008  delaunay  Qbbound-last  Qz-infinity-point  Qcoplanar-keep
+  Q12-allow-wide  Qtriangulate  _pre-merge  _zero-centrum  Qinterior-keep
+  Pgood  _max-width 3.8e+02  Error-roundoff 2.9e-13  _one-merge 2e-12
+  Visible-distance 5.8e-13  U-max-coplanar 5.8e-13  Width-outside 1.2e-12
+  _wide-facet 3.5e-12  _maxoutside 2.3e-12
+
+seed 161718 discarded: mixed-sheet cell fraction 26.39% >= --max-thick-cell-frac 5.00%
+seed 279593 discarded: mixed-sheet cell fraction 23.15% >= --max-thick-cell-frac 5.00%
+seed 221933 discarded: mixed-sheet cell fraction 6.44% >= --max-thick-cell-frac 5.00%
+[8/128] wrote /w/out/1218_patch_published/patches_P/band-seed92161-20261222-140149-067.tifxyz tracks=899 valid=124289 area=2.157275cm² secs=31.4
+seed 825962 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Qc Qz Qt Qbb Q12
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 871992043  delaunay  Qcoplanar-keep  Qz-infinity-point  Qtriangulate
+  Qbbound-last  Q12-allow-wide  _pre-merge  _zero-centrum  Qinterior-keep
+  Pgood  _max-width 9.4e+02  Error-roundoff 6.5e-13  _one-merge 4.6e-12
+  Visible-distance 1.3e-12  U-max-coplanar 1.3e-12  Width-outside 2.6e-12
+  _wide-facet 7.9e-12  _maxoutside 5.2e-12
+
+seed 981395 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Qc Qz Qt Qbb Q12
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 871992043  delaunay  Qcoplanar-keep  Qz-infinity-point  Qtriangulate
+  Qbbound-last  Q12-allow-wide  _pre-merge  _zero-centrum  Qinterior-keep
+  Pgood  _max-width 1e+03  Error-roundoff 7e-13  _one-merge 4.9e-12
+  Visible-distance 1.4e-12  U-max-coplanar 1.4e-12  Width-outside 2.8e-12
+  _wide-facet 8.3e-12  _maxoutside 5.6e-12
+
+seed 246625 discarded: mixed-sheet cell fraction 26.83% >= --max-thick-cell-frac 5.00%
+seed 298868 discarded: 0.764430 cm² < --min-size 1.000000 cm²
+seed 184520 discarded: mixed-sheet cell fraction 15.93% >= --max-thick-cell-frac 5.00%
+seed 59176 discarded: mixed-sheet cell fraction 22.09% >= --max-thick-cell-frac 5.00%
+seed 208368 discarded: mixed-sheet cell fraction 15.29% >= --max-thick-cell-frac 5.00%
+seed 382719 discarded: mixed-sheet cell fraction 7.40% >= --max-thick-cell-frac 5.00%
+seed 105589 discarded: 0.860575 cm² < --min-size 1.000000 cm²
+seed 199155 discarded: 0.024294 cm² < --min-size 1.000000 cm²
+seed 544802 discarded: mixed-sheet cell fraction 19.26% >= --max-thick-cell-frac 5.00%
+seed 652953 discarded: 0.179792 cm² < --min-size 1.000000 cm²
+seed 320298 discarded: 0.874447 cm² < --min-size 1.000000 cm²
+[9/128] wrote /w/out/1218_patch_published/patches_P/band-seed272452-20261222-140213-657.tifxyz tracks=465 valid=70788 area=1.108221cm² secs=15.9
+seed 504364 discarded: mixed-sheet cell fraction 20.97% >= --max-thick-cell-frac 5.00%
+[10/128] wrote /w/out/1218_patch_published/patches_P/band-seed383664-20261222-140214-137.tifxyz tracks=940 valid=87779 area=1.312828cm² secs=20.5
+seed 104982 discarded: mixed-sheet cell fraction 11.27% >= --max-thick-cell-frac 5.00%
+seed 15555 discarded: 0.436481 cm² < --min-size 1.000000 cm²
+seed 354747 discarded: mixed-sheet cell fraction 20.94% >= --max-thick-cell-frac 5.00%
+seed 380105 discarded: mixed-sheet cell fraction 10.39% >= --max-thick-cell-frac 5.00%
+seed 319375 discarded: 0.347372 cm² < --min-size 1.000000 cm²
+seed 371481 discarded: mixed-sheet cell fraction 18.27% >= --max-thick-cell-frac 5.00%
+seed 374416 discarded: mixed-sheet cell fraction 15.78% >= --max-thick-cell-frac 5.00%
+seed 235024 discarded: mixed-sheet cell fraction 26.24% >= --max-thick-cell-frac 5.00%
+seed 255364 discarded: 0.619797 cm² < --min-size 1.000000 cm²
+seed 166899 discarded: mixed-sheet cell fraction 17.46% >= --max-thick-cell-frac 5.00%
+seed 207900 discarded: mixed-sheet cell fraction 5.41% >= --max-thick-cell-frac 5.00%
+seed 69371 discarded: mixed-sheet cell fraction 15.38% >= --max-thick-cell-frac 5.00%
+seed 649434 discarded: 0.602862 cm² < --min-size 1.000000 cm²
+[11/128] wrote /w/out/1218_patch_published/patches_P/band-seed72748-20261222-140224-124.tifxyz tracks=860 valid=128887 area=2.166661cm² secs=31.7
+seed 309073 discarded: mixed-sheet cell fraction 20.34% >= --max-thick-cell-frac 5.00%
+seed 3806 discarded: mixed-sheet cell fraction 25.56% >= --max-thick-cell-frac 5.00%
+seed 262463 discarded: mixed-sheet cell fraction 8.80% >= --max-thick-cell-frac 5.00%
+seed 252457 discarded: mixed-sheet cell fraction 25.43% >= --max-thick-cell-frac 5.00%
+seed 1106 discarded: mixed-sheet cell fraction 27.05% >= --max-thick-cell-frac 5.00%
+seed 45456 discarded: 0.655068 cm² < --min-size 1.000000 cm²
+seed 69753 discarded: mixed-sheet cell fraction 7.63% >= --max-thick-cell-frac 5.00%
+seed 121886 discarded: mixed-sheet cell fraction 8.74% >= --max-thick-cell-frac 5.00%
+seed 245299 discarded: mixed-sheet cell fraction 8.82% >= --max-thick-cell-frac 5.00%
+seed 388816 discarded: mixed-sheet cell fraction 12.60% >= --max-thick-cell-frac 5.00%
+seed 110142 discarded: mixed-sheet cell fraction 23.10% >= --max-thick-cell-frac 5.00%
+seed 348413 discarded: mixed-sheet cell fraction 14.79% >= --max-thick-cell-frac 5.00%
+seed 338006 discarded: mixed-sheet cell fraction 22.36% >= --max-thick-cell-frac 5.00%
+seed 19104 discarded: mixed-sheet cell fraction 18.09% >= --max-thick-cell-frac 5.00%
+seed 131454 discarded: mixed-sheet cell fraction 23.67% >= --max-thick-cell-frac 5.00%
+[12/128] wrote /w/out/1218_patch_published/patches_P/band-seed277945-20261222-140239-661.tifxyz tracks=1981 valid=170958 area=1.925998cm² secs=38.0
+seed 59699 discarded: mixed-sheet cell fraction 21.15% >= --max-thick-cell-frac 5.00%
+seed 97564 discarded: mixed-sheet cell fraction 24.75% >= --max-thick-cell-frac 5.00%
+seed 53527 discarded: mixed-sheet cell fraction 21.90% >= --max-thick-cell-frac 5.00%
+only 12 of 128 requested patches were written

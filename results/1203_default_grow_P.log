@@ -1,0 +1,255 @@
+seed 196598 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Q12 Qt Qbb Qz Qc
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 852512730  delaunay  Q12-allow-wide  Qtriangulate  Qbbound-last
+  Qz-infinity-point  Qcoplanar-keep  _pre-merge  _zero-centrum  Qinterior-keep
+  Pgood  _max-width 4.4e+02  Error-roundoff 3e-13  _one-merge 2.1e-12
+  Visible-distance 6.1e-13  U-max-coplanar 6.1e-13  Width-outside 1.2e-12
+  _wide-facet 3.7e-12  _maxoutside 2.4e-12
+
+seed 169681 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Qt Qc Q12 Qbb Qz
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 852512730  delaunay  Qtriangulate  Qcoplanar-keep  Q12-allow-wide
+  Qbbound-last  Qz-infinity-point  _pre-merge  _zero-centrum  Qinterior-keep
+  Pgood  _max-width 9.8e+02  Error-roundoff 6.8e-13  _one-merge 4.8e-12
+  Visible-distance 1.4e-12  U-max-coplanar 1.4e-12  Width-outside 2.7e-12
+  _wide-facet 8.2e-12  _maxoutside 5.4e-12
+
+seed 168273 discarded: 0.000000 cm² < --min-size 1.000000 cm²
+seed 218406 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Qt Qbb Qz Qc Q12
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 852529537  delaunay  Qtriangulate  Qbbound-last  Qz-infinity-point
+  Qcoplanar-keep  Q12-allow-wide  _pre-merge  _zero-centrum  Qinterior-keep
+  Pgood  _max-width 3.3e+02  Error-roundoff 2.3e-13  _one-merge 1.6e-12
+  Visible-distance 4.6e-13  U-max-coplanar 4.6e-13  Width-outside 9.1e-13
+  _wide-facet 2.7e-12  _maxoutside 1.8e-12
+
+seed 231873 discarded: 0.006260 cm² < --min-size 1.000000 cm²
+seed 95560 discarded: 0.009355 cm² < --min-size 1.000000 cm²
+seed 234740 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Q12 Qc Qt Qbb Qz
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 852529537  delaunay  Q12-allow-wide  Qcoplanar-keep  Qtriangulate
+  Qbbound-last  Qz-infinity-point  _pre-merge  _zero-centrum  Qinterior-keep
+  Pgood  _max-width 9.6e+02  Error-roundoff 7e-13  _one-merge 4.9e-12
+  Visible-distance 1.4e-12  U-max-coplanar 1.4e-12  Width-outside 2.8e-12
+  _wide-facet 8.4e-12  _maxoutside 5.6e-12
+
+seed 241572 discarded: 0.000000 cm² < --min-size 1.000000 cm²
+seed 182190 discarded: 0.007260 cm² < --min-size 1.000000 cm²
+seed 233207 discarded: 0.027192 cm² < --min-size 1.000000 cm²
+seed 231012 discarded: 0.054832 cm² < --min-size 1.000000 cm²
+seed 146198 discarded: 0.012609 cm² < --min-size 1.000000 cm²
+seed 70613 discarded: 0.063513 cm² < --min-size 1.000000 cm²
+seed 103072 discarded: 0.019487 cm² < --min-size 1.000000 cm²
+seed 4423 discarded: 0.036011 cm² < --min-size 1.000000 cm²
+seed 233218 discarded: 0.018051 cm² < --min-size 1.000000 cm²
+seed 5851 discarded: 0.003687 cm² < --min-size 1.000000 cm²
+seed 6734 discarded: 0.048914 cm² < --min-size 1.000000 cm²
+seed 125337 discarded: 0.006634 cm² < --min-size 1.000000 cm²
+seed 60121 discarded: 0.006274 cm² < --min-size 1.000000 cm²
+seed 148236 discarded: 0.011046 cm² < --min-size 1.000000 cm²
+seed 4815 discarded: 0.004436 cm² < --min-size 1.000000 cm²
+seed 113191 discarded: 0.066394 cm² < --min-size 1.000000 cm²
+seed 162566 discarded: 0.002564 cm² < --min-size 1.000000 cm²
+seed 22925 discarded: 0.025956 cm² < --min-size 1.000000 cm²
+seed 33975 discarded: 0.038352 cm² < --min-size 1.000000 cm²
+seed 29457 discarded: 0.116576 cm² < --min-size 1.000000 cm²
+seed 76156 discarded: 0.047024 cm² < --min-size 1.000000 cm²
+seed 70052 discarded: 0.180782 cm² < --min-size 1.000000 cm²
+seed 82602 discarded: 0.056554 cm² < --min-size 1.000000 cm²
+seed 137762 discarded: 0.122860 cm² < --min-size 1.000000 cm²
+seed 139269 discarded: 0.012833 cm² < --min-size 1.000000 cm²
+seed 231283 discarded: 0.017247 cm² < --min-size 1.000000 cm²
+seed 142014 discarded: 0.018009 cm² < --min-size 1.000000 cm²
+seed 102409 discarded: 0.226107 cm² < --min-size 1.000000 cm²
+seed 214183 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Qbb Q12 Qt Qc Qz
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 852579958  delaunay  Qbbound-last  Q12-allow-wide  Qtriangulate
+  Qcoplanar-keep  Qz-infinity-point  _pre-merge  _zero-centrum  Qinterior-keep
+  Pgood  _max-width 5.1e+02  Error-roundoff 3.5e-13  _one-merge 2.5e-12
+  Visible-distance 7.1e-13  U-max-coplanar 7.1e-13  Width-outside 1.4e-12
+  _wide-facet 4.2e-12  _maxoutside 2.8e-12
+
+seed 230815 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Qc Q12 Qbb Qt Qz
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 852579958  delaunay  Qcoplanar-keep  Q12-allow-wide  Qbbound-last
+  Qtriangulate  Qz-infinity-point  _pre-merge  _zero-centrum  Qinterior-keep
+  Pgood  _max-width 7.5e+02  Error-roundoff 5.2e-13  _one-merge 3.7e-12
+  Visible-distance 1e-12  U-max-coplanar 1e-12  Width-outside 2.1e-12
+  _wide-facet 6.3e-12  _maxoutside 4.2e-12
+
+seed 80666 discarded: 0.037898 cm² < --min-size 1.000000 cm²
+seed 244822 discarded: 0.038905 cm² < --min-size 1.000000 cm²
+seed 133532 discarded: 0.266439 cm² < --min-size 1.000000 cm²
+seed 103156 discarded: 0.037576 cm² < --min-size 1.000000 cm²
+seed 25900 discarded: 0.040539 cm² < --min-size 1.000000 cm²
+seed 21840 discarded: 0.000000 cm² < --min-size 1.000000 cm²
+seed 154790 discarded: 0.180357 cm² < --min-size 1.000000 cm²
+seed 30293 discarded: 0.036470 cm² < --min-size 1.000000 cm²
+seed 249620 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Qc Q12 Qbb Qt Qz
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 852596765  delaunay  Qcoplanar-keep  Q12-allow-wide  Qbbound-last
+  Qtriangulate  Qz-infinity-point  _pre-merge  _zero-centrum  Qinterior-keep
+  Pgood  _max-width 9.9e+02  Error-roundoff 6.9e-13  _one-merge 4.8e-12
+  Visible-distance 1.4e-12  U-max-coplanar 1.4e-12  Width-outside 2.7e-12
+  _wide-facet 8.2e-12  _maxoutside 5.5e-12
+
+seed 98185 discarded: 0.006675 cm² < --min-size 1.000000 cm²
+seed 25495 discarded: 0.316784 cm² < --min-size 1.000000 cm²
+seed 81595 discarded: 0.033875 cm² < --min-size 1.000000 cm²
+seed 935 discarded: 0.051460 cm² < --min-size 1.000000 cm²
+seed 224039 discarded: 0.046321 cm² < --min-size 1.000000 cm²
+seed 180796 discarded: 0.048439 cm² < --min-size 1.000000 cm²
+seed 244296 discarded: 0.001452 cm² < --min-size 1.000000 cm²
+seed 17558 discarded: 0.000000 cm² < --min-size 1.000000 cm²
+seed 186617 discarded: 0.023647 cm² < --min-size 1.000000 cm²
+seed 206036 discarded: 0.017280 cm² < --min-size 1.000000 cm²
+seed 180377 discarded: 0.011776 cm² < --min-size 1.000000 cm²
+seed 101057 discarded: 0.040236 cm² < --min-size 1.000000 cm²
+seed 36841 discarded: 0.000739 cm² < --min-size 1.000000 cm²
+seed 69393 discarded: 0.039416 cm² < --min-size 1.000000 cm²
+seed 214482 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Qt Qbb Q12 Qc Qz
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 852613572  delaunay  Qtriangulate  Qbbound-last  Q12-allow-wide
+  Qcoplanar-keep  Qz-infinity-point  _pre-merge  _zero-centrum  Qinterior-keep
+  Pgood  _max-width 3.3e+02  Error-roundoff 2.3e-13  _one-merge 1.6e-12
+  Visible-distance 4.6e-13  U-max-coplanar 4.6e-13  Width-outside 9.3e-13
+  _wide-facet 2.8e-12  _maxoutside 1.9e-12
+
+seed 174440 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Qt Qbb Q12 Qc Qz
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 852613572  delaunay  Qtriangulate  Qbbound-last  Q12-allow-wide
+  Qcoplanar-keep  Qz-infinity-point  _pre-merge  _zero-centrum  Qinterior-keep
+  Pgood  _max-width 1.2e+03  Error-roundoff 8e-13  _one-merge 5.6e-12
+  Visible-distance 1.6e-12  U-max-coplanar 1.6e-12  Width-outside 3.2e-12
+  _wide-facet 9.6e-12  _maxoutside 6.4e-12
+
+seed 74337 discarded: 0.459881 cm² < --min-size 1.000000 cm²
+seed 56649 discarded: 0.239264 cm² < --min-size 1.000000 cm²
+seed 102356 discarded: 0.215287 cm² < --min-size 1.000000 cm²
+seed 122616 discarded: 0.085428 cm² < --min-size 1.000000 cm²
+seed 120252 discarded: 0.074475 cm² < --min-size 1.000000 cm²
+seed 64261 discarded: 0.000368 cm² < --min-size 1.000000 cm²
+seed 29896 discarded: 0.113936 cm² < --min-size 1.000000 cm²
+seed 218402 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Q12 Qt Qbb Qc Qz
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 852613572  delaunay  Q12-allow-wide  Qtriangulate  Qbbound-last
+  Qcoplanar-keep  Qz-infinity-point  _pre-merge  _zero-centrum  Qinterior-keep
+  Pgood  _max-width 7.6e+02  Error-roundoff 5.3e-13  _one-merge 3.7e-12
+  Visible-distance 1.1e-12  U-max-coplanar 1.1e-12  Width-outside 2.1e-12
+  _wide-facet 6.3e-12  _maxoutside 4.2e-12
+
+seed 69842 discarded: 0.593585 cm² < --min-size 1.000000 cm²
+seed 157413 discarded: 0.162042 cm² < --min-size 1.000000 cm²
+seed 248467 failed: ValueError: only 60 surface points grown
+seed 103037 discarded: 0.005897 cm² < --min-size 1.000000 cm²
+seed 196880 discarded: 0.020578 cm² < --min-size 1.000000 cm²
+seed 122827 discarded: 0.007710 cm² < --min-size 1.000000 cm²
+seed 88264 discarded: 0.000000 cm² < --min-size 1.000000 cm²
+seed 48051 discarded: 0.001107 cm² < --min-size 1.000000 cm²
+seed 158974 discarded: 0.094574 cm² < --min-size 1.000000 cm²
+seed 63531 discarded: 0.224948 cm² < --min-size 1.000000 cm²
+seed 72029 discarded: 0.613485 cm² < --min-size 1.000000 cm²
+seed 123175 discarded: 0.025338 cm² < --min-size 1.000000 cm²
+seed 53745 discarded: 0.022063 cm² < --min-size 1.000000 cm²
+seed 67544 discarded: 0.348204 cm² < --min-size 1.000000 cm²
+seed 207719 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Q12 Qc Qt Qbb Qz
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 852630379  delaunay  Q12-allow-wide  Qcoplanar-keep  Qtriangulate
+  Qbbound-last  Qz-infinity-point  _pre-merge  _zero-centrum  Qinterior-keep
+  Pgood  _max-width 4.3e+02  Error-roundoff 3e-13  _one-merge 2.1e-12
+  Visible-distance 6e-13  U-max-coplanar 6e-13  Width-outside 1.2e-12
+  _wide-facet 3.6e-12  _maxoutside 2.4e-12
+
+seed 242285 discarded: 0.019157 cm² < --min-size 1.000000 cm²
+seed 73837 discarded: 0.066779 cm² < --min-size 1.000000 cm²
+seed 85179 discarded: 0.047038 cm² < --min-size 1.000000 cm²
+seed 74200 discarded: 0.511047 cm² < --min-size 1.000000 cm²
+seed 111509 discarded: 0.118215 cm² < --min-size 1.000000 cm²
+seed 100988 discarded: 0.045710 cm² < --min-size 1.000000 cm²
+seed 184905 discarded: 0.009973 cm² < --min-size 1.000000 cm²
+seed 58426 discarded: 0.130575 cm² < --min-size 1.000000 cm²
+seed 90139 discarded: 0.059014 cm² < --min-size 1.000000 cm²
+seed 91151 discarded: 0.145485 cm² < --min-size 1.000000 cm²
+seed 105886 discarded: 0.030843 cm² < --min-size 1.000000 cm²
+seed 107432 discarded: 0.009552 cm² < --min-size 1.000000 cm²
+seed 29489 discarded: 0.084600 cm² < --min-size 1.000000 cm²
+seed 72134 discarded: 0.207598 cm² < --min-size 1.000000 cm²
+seed 207736 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Qc Qz Qt Q12 Qbb
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 852663993  delaunay  Qcoplanar-keep  Qz-infinity-point  Qtriangulate
+  Q12-allow-wide  Qbbound-last  _pre-merge  _zero-centrum  Qinterior-keep
+  Pgood  _max-width 7e+02  Error-roundoff 4.9e-13  _one-merge 3.4e-12
+  Visible-distance 9.8e-13  U-max-coplanar 9.8e-13  Width-outside 2e-12
+  _wide-facet 5.9e-12  _maxoutside 3.9e-12
+
+seed 115756 discarded: 0.076790 cm² < --min-size 1.000000 cm²
+seed 50290 discarded: 0.171493 cm² < --min-size 1.000000 cm²
+seed 196580 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Q12 Qt Qbb Qz Qc
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 852663993  delaunay  Q12-allow-wide  Qtriangulate  Qbbound-last
+  Qz-infinity-point  Qcoplanar-keep  _pre-merge  _zero-centrum  Qinterior-keep
+  Pgood  _max-width 4.9e+02  Error-roundoff 3.7e-13  _one-merge 2.6e-12
+  Visible-distance 7.4e-13  U-max-coplanar 7.4e-13  Width-outside 1.5e-12
+  _wide-facet 4.4e-12  _maxoutside 3e-12
+
+seed 234157 discarded: 0.011384 cm² < --min-size 1.000000 cm²
+seed 86454 discarded: 0.079368 cm² < --min-size 1.000000 cm²
+seed 10627 discarded: 0.026383 cm² < --min-size 1.000000 cm²
+seed 64717 discarded: 0.000000 cm² < --min-size 1.000000 cm²
+seed 89832 discarded: 0.157056 cm² < --min-size 1.000000 cm²
+seed 93390 discarded: 0.024708 cm² < --min-size 1.000000 cm²
+seed 61040 discarded: 0.179748 cm² < --min-size 1.000000 cm²
+seed 229979 discarded: 0.013602 cm² < --min-size 1.000000 cm²
+seed 172705 failed: QhullError: QH6013 qhull input error: input is less than 3-dimensional since all points have the same x coordinate    0
+
+While executing:  | qhull d Q12 Qc Qt Qbb Qz
+Options selected for Qhull 2020.2.r 2020/08/31:
+  run-id 852680800  delaunay  Q12-allow-wide  Qcoplanar-keep  Qtriangulate
+  Qbbound-last  Qz-infinity-point  _pre-merge  _zero-centrum  Qinterior-keep
+  Pgood  _max-width 1.2e+03  Error-roundoff 8.1e-13  _one-merge 5.7e-12
+  Visible-distance 1.6e-12  U-max-coplanar 1.6e-12  Width-outside 3.2e-12
+  _wide-facet 9.7e-12  _maxoutside 6.5e-12
+
+seed 130987 discarded: 0.000000 cm² < --min-size 1.000000 cm²
+seed 85219 discarded: 0.000732 cm² < --min-size 1.000000 cm²
+seed 69511 discarded: 0.318791 cm² < --min-size 1.000000 cm²
+seed 116780 discarded: 0.081160 cm² < --min-size 1.000000 cm²
+seed 70207 discarded: 0.199660 cm² < --min-size 1.000000 cm²
+seed 111534 discarded: 0.067105 cm² < --min-size 1.000000 cm²
+seed 77111 discarded: 0.072603 cm² < --min-size 1.000000 cm²
+seed 128782 discarded: 0.129963 cm² < --min-size 1.000000 cm²
+seed 120065 discarded: 0.030125 cm² < --min-size 1.000000 cm²
+seed 158304 discarded: 0.137783 cm² < --min-size 1.000000 cm²
+seed 139928 discarded: 0.105253 cm² < --min-size 1.000000 cm²
+seed 53945 discarded: 0.407431 cm² < --min-size 1.000000 cm²
+seed 106648 discarded: 0.076185 cm² < --min-size 1.000000 cm²
+seed 62956 discarded: 0.609012 cm² < --min-size 1.000000 cm²
+seed 65199 discarded: 0.472970 cm² < --min-size 1.000000 cm²
+seed 98396 discarded: 0.342420 cm² < --min-size 1.000000 cm²
+only 0 of 128 requested patches were written

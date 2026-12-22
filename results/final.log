@@ -1,0 +1,55 @@
+0
+ls: cannot access '/root/.aws': No such file or directory
+== main adbc99aab
+$ .venv/bin/python extract_surface_tracks.py \
+    --predictions s3://vesuvius-challenge-open-data/PHerc1545/representations/predictions/surfaces/20250821151648-surface-20260413222639-surface-m7-L0-th0.2.zarr/0 \
+    --out /w/ds_main/tracks/PHerc1545.dbm \
+    --z-min 8800 --z-max 10000
+  File "/w/villa/spiral-fitting/.venv/lib/python3.14/site-packages/botocore/auth.py", line 429, in add_auth
+    raise NoCredentialsError()
+botocore.exceptions.NoCredentialsError: Unable to locate credentials
+exit 1, 2 s
+
+== patched, diff 922136efc471
+$ .venv/bin/python extract_surface_tracks.py \
+    --predictions s3://vesuvius-challenge-open-data/PHerc1545/representations/predictions/surfaces/20250821151648-surface-20260413222639-surface-m7-L0-th0.2.zarr/0 \
+    --out /w/ds_patch/tracks/PHerc1545.dbm \
+    --z-min 8800 --z-max 10000 --preset published
+packing track store:  88%|████████▊ | 653/738 [00:05<00:00, 138.02keys/s]
+packing track store:  92%|█████████▏| 680/738 [00:06<00:00, 154.24keys/s]
+packing track store: 100%|██████████| 738/738 [00:06<00:00, 121.39keys/s]
+exit 0, 116 s
+
+$ .venv/bin/python build_track_crossings.py /w/ds_patch/tracks/PHerc1545.dbm
+encoding crossing CSR:   0%|          | 0/3071040 [00:00<?, ?pairs/s]
+encoding crossing CSR:  65%|██████▌   | 2000000/3071040 [00:00<00:00, 13026456.32pairs/s]
+encoding crossing CSR: 100%|██████████| 3071040/3071040 [00:00<00:00, 16147579.04pairs/s]
+exit 0, 9 s
+
+$ .venv/bin/python grow_track_graph.py \
+    /w/ds_patch/tracks/PHerc1545.dbm.vctracks \
+    /w/ds_patch/tracks/PHerc1545.dbm.crossings.npz \
+    /w/ds_patch/graph_patches \
+    --random-count 1000 --workers 16
+[999/1000] wrote /w/ds_patch/graph_patches/band-seed451722-20261222-143829-723.tifxyz tracks=91 valid=8549 area=0.093717cm² secs=1.1
+seed 94456 discarded: mixed-sheet cell fraction 20.57% >= --max-thick-cell-frac 5.00%
+[1000/1000] wrote /w/ds_patch/graph_patches/band-seed273396-20261222-143830-951.tifxyz tracks=170 valid=14453 area=0.157090cm² secs=1.8
+exit 0, 647 s
+
+ALL_PRINTED_COMMANDS_PASS
+== tests, patched
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+71 passed, 43 warnings, 10 subtests passed in 17.61s
+== new tests on main's script
+FAILED tests/test_extract_surface_tracks.py::test_only_the_open_data_bucket_is_read_anonymously[s3://vesuvius-challenge-open-data/PHerc1545/predictions.zarr/0-True]
+FAILED tests/test_extract_surface_tracks.py::test_slab_layout_reaches_the_backend
+FAILED tests/test_extract_surface_tracks.py::test_slab_layout_off_the_downsample_grid_is_rejected[options0]
+FAILED tests/test_extract_surface_tracks.py::test_slab_layout_off_the_downsample_grid_is_rejected[options1]
+FAILED tests/test_extract_surface_tracks.py::test_slab_layout_off_the_downsample_grid_is_rejected[options2]
+FAILED tests/test_extract_surface_tracks.py::test_slab_layout_off_the_downsample_grid_is_rejected[options3]
+FAILED tests/test_extract_surface_tracks.py::test_slab_layout_off_the_downsample_grid_is_rejected[options4]
+FAILED tests/test_extract_surface_tracks.py::test_resume_with_another_slab_layout_is_rejected
+8 failed, 37 passed in 15.12s
+FINAL_DONE

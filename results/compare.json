@@ -1,0 +1,26 @@
+{
+ "main_b16_nocompile1.tif": {
+  "pearson": 0.999995466225654,
+  "max_abs": 1.0,
+  "identical": 0.9893243811473911,
+  "pixels": 21879200
+ },
+ "main_b16_warm1.tif": {
+  "pearson": 1.0,
+  "max_abs": 0.0,
+  "identical": 1.0,
+  "pixels": 21879200
+ },
+ "main_b1_cold.tif": {
+  "pearson": 0.9999971810325002,
+  "max_abs": 1.0,
+  "identical": 0.9933732951844675,
+  "pixels": 21879200
+ },
+ "main_b1_nocompile.tif": {
+  "pearson": 0.9999954725000637,
+  "max_abs": 1.0,
+  "identical": 0.989339875315368,
+  "pixels": 21879200
+ }
+}

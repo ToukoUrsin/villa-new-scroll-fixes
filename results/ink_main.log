@@ -1,0 +1,10 @@
+main_b16_cold exit=0 s=176.573059303 options: --batch-size 16 --num-workers 8
+main_b16_warm1 exit=0 s=39.100299872 options: --batch-size 16 --num-workers 8
+main_b16_warm2 exit=0 s=38.899134851 options: --batch-size 16 --num-workers 8
+main_b16_nocompile1 exit=0 s=20.200344246 options: --batch-size 16 --num-workers 8 --no-compile
+main_b16_nocompile2 exit=0 s=19.962598833 options: --batch-size 16 --num-workers 8 --no-compile
+main_b16_nocompile3 exit=0 s=20.004197265 options: --batch-size 16 --num-workers 8 --no-compile
+main_b1_cold exit=0 s=37.987499706 options: 
+main_b1_warm exit=0 s=21.816720010 options: 
+main_b1_nocompile exit=0 s=22.875952123 options: --no-compile
+INK_main_DONE

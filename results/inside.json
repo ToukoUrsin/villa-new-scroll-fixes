@@ -1,0 +1,62 @@
+{
+ "1545 default P": {
+  "patches": 1,
+  "inside": 0,
+  "inside_area_once_cm2": 0.0
+ },
+ "1545 default T": {
+  "patches": 1000,
+  "inside": 878,
+  "inside_area_once_cm2": 17.430804744735465
+ },
+ "1545 published P": {
+  "patches": 22,
+  "inside": 8,
+  "inside_area_once_cm2": 6.777378711841418
+ },
+ "1545 published T": {
+  "patches": 1000,
+  "inside": 948,
+  "inside_area_once_cm2": 87.6398127675555
+ },
+ "1203 default P": {
+  "patches": 0,
+  "inside": 0,
+  "inside_area_once_cm2": 0.0
+ },
+ "1203 default T": {
+  "patches": 1000,
+  "inside": 967,
+  "inside_area_once_cm2": 26.60021742514108
+ },
+ "1203 published P": {
+  "patches": 23,
+  "inside": 19,
+  "inside_area_once_cm2": 22.409010149856325
+ },
+ "1203 published T": {
+  "patches": 1000,
+  "inside": 955,
+  "inside_area_once_cm2": 100.49318140431275
+ },
+ "1218 default P": {
+  "patches": 0,
+  "inside": 0,
+  "inside_area_once_cm2": 0.0
+ },
+ "1218 default T": {
+  "patches": 1000,
+  "inside": 906,
+  "inside_area_once_cm2": 19.011714204167646
+ },
+ "1218 published P": {
+  "patches": 12,
+  "inside": 12,
+  "inside_area_once_cm2": 11.312063688935508
+ },
+ "1218 published T": {
+  "patches": 1000,
+  "inside": 916,
+  "inside_area_once_cm2": 89.21803411944289
+ }
+}

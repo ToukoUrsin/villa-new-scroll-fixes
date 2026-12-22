@@ -1,0 +1,4 @@
+extract exit=0 s=102.093485962
+crossings exit=0 s=8.616732043
+grow_P exit=2 seeds=128 patches=23 s=112.826747850
+grow_T exit=0 patches=1000 s=308.914819685

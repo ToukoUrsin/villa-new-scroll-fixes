@@ -1,0 +1,45 @@
+200 https://arxiv.org/abs/2512.04927
+200 https://dl.ash2txt.org/datasets/spiral_datasets/PHercParis4/
+200 https://github.com/ScrollPrize/villa/blob/main/spiral-fitting/README.md
+200 https://github.com/ScrollPrize/villa/blob/main/spiral-fitting/README.md#extracting-surface-tracks
+200 https://github.com/ScrollPrize/villa/blob/main/spiral-fitting/README.md#internet-flow-ssh-attach
+200 https://github.com/ScrollPrize/villa/blob/main/spiral-fitting/README.md#one-time-dataset-ingest
+200 https://github.com/ScrollPrize/villa/blob/main/spiral-fitting/README.md#running-without-cuda
+200 https://github.com/ScrollPrize/villa/blob/main/spiral-fitting/config.py
+200 https://github.com/ScrollPrize/villa/blob/main/spiral-fitting/fit_spiral.py
+200 https://github.com/ScrollPrize/villa/blob/main/spiral-fitting/flow_fields.py
+200 https://github.com/ScrollPrize/villa/blob/main/spiral-fitting/grow_track_graph.py
+200 https://github.com/ScrollPrize/villa/blob/main/spiral-fitting/pyproject.toml
+200 https://github.com/ScrollPrize/villa/blob/main/spiral-fitting/render_ink.py
+200 https://github.com/ScrollPrize/villa/blob/main/spiral-fitting/runners/run_single.py
+200 https://github.com/ScrollPrize/villa/blob/main/spiral-fitting/transforms.py
+200 https://github.com/ScrollPrize/villa/blob/main/vesuvius/docs/inference.md
+200 https://github.com/ScrollPrize/villa/blob/main/vesuvius/src/vesuvius/neural_tracing/winding_models/legacy/winding_model_9um/NATIVE_PHASE_CACHE.md
+200 https://github.com/ScrollPrize/villa/blob/main/volume-cartographer/scripts/build_macos.sh
+200 https://github.com/ScrollPrize/villa/blob/main/volume-cartographer/scripts/install_build_deps.sh
+200 https://github.com/ScrollPrize/villa/tree/c7de81c8636873ab51e2d16b2b1bedc640914077/vesuvius/src/vesuvius/neural_tracing/winding_models
+200 https://github.com/ScrollPrize/villa/tree/main/lasagna
+200 https://github.com/ScrollPrize/villa/tree/main/spiral-fitting
+200 https://github.com/ScrollPrize/villa/tree/main/spiral-fitting/configs
+200 https://github.com/ScrollPrize/villa/tree/main/vesuvius/src/vesuvius/neural_tracing/winding_models/legacy/winding_model_9um
+200 https://huggingface.co/scrollprize/lasagna-fiber
+200 https://huggingface.co/scrollprize/surface_m7_nnunet
+200 https://huggingface.co/scrollprize/winding_model_9um
+27 links, 0 not 200
+script bootstrap_venv.py ['lasagna/scripts/bootstrap_venv.py']
+script build_track_crossings.py ['spiral-fitting/build_track_crossings.py']
+script config.py ['lasagna/snap_surf/config.py', 'vesuvius/src/vesuvius/ink_detection/config.py', 'vesuvius/src/vesuvius/neural_tracing/autoreg_mesh/config.py']
+script export_spiral_supervision.py ['vesuvius/src/vesuvius/neural_tracing/winding_models/legacy/winding_model_9um/export_spiral_supervision.py']
+script extract_surface_tracks.py ['spiral-fitting/extract_surface_tracks.py']
+script fiber_direction_samples.py ['spiral-fitting/fiber_direction_samples.py']
+script fit_spiral.py ['spiral-fitting/fit_spiral.py']
+script flow_fields.py ['spiral-fitting/flow_fields.py']
+script get_ink_metrics.py ['spiral-fitting/get_ink_metrics.py']
+script grow_track_graph.py ['spiral-fitting/grow_track_graph.py']
+script infer_winding_volume.py ['vesuvius/src/vesuvius/neural_tracing/winding_models/legacy/winding_model_9um/infer_winding_volume.py']
+script render_ink.py ['spiral-fitting/render_ink.py']
+script run_single.py ['spiral-fitting/runners/run_single.py']
+script run_sweep.py ['spiral-fitting/runners/run_sweep.py']
+script spiral_service.py ['spiral-fitting/spiral_service.py']
+script train_winding_model.py NOT IN THE TREE
+script transforms.py ['foundation/sam2-photogrammetry/training/dataset/transforms.py', 'foundation/sam2-photogrammetry/sam2/utils/transforms.py', 'spiral-fitting/transforms.py']

@@ -1,0 +1,32 @@
+total 5837208
+drwxr-xr-x 2 root   root         4096 Dec 22 14:19 .
+drwxrwxr-x 4 ubuntu ubuntu       4096 Dec 22 14:19 ..
+-rw-r--r-- 1 root   root   5977288704 Dec 22 14:19 PHerc0358_20250821151737_surface_m7_L0_th0.2.dbm
+extract0358 exit=0
+{
+ "keys_ours": 50,
+ "keys_published": 50,
+ "same_keys": true,
+ "tracks_ours": 268403,
+ "tracks_published": 193666,
+ "points_ours": 17002841,
+ "points_published": 14116190,
+ "points_ratio": 1.204492217800979,
+ "voxels_shared_of_published": 0.9802944849385424,
+ "voxels_shared_of_ours": 0.8135289016050583
+}
+/w/out/1545_main_https/patches_P {"patches": 1, "patches_ge_1cm2": 1, "total_cm2": 1.0268540757128848, "median_cm2": 1.0268540757128848, "max_cm2": 1.0268540757128848, "union_cm2": 1.0268540757128848, "vertices": 3200, "near_surface": 0.999375}
+/w/out/1545_main_https/patches_T {"patches": 1039, "patches_ge_1cm2": 0, "total_cm2": 38.20600887057195, "median_cm2": 0.01923414918348715, "max_cm2": 0.552407690974698, "union_cm2": 21.975161604195968, "vertices": 140015, "near_surface": 0.9985358711566618}
+/w/out/1545_patch_default/patches_P {"patches": 1, "patches_ge_1cm2": 1, "total_cm2": 1.0268540757128848, "median_cm2": 1.0268540757128848, "max_cm2": 1.0268540757128848, "union_cm2": 1.0268540757128848, "vertices": 3200, "near_surface": 0.999375}
+/w/out/1545_patch_default/patches_T {"patches": 1039, "patches_ge_1cm2": 0, "total_cm2": 38.20600887057195, "median_cm2": 0.01923414918348715, "max_cm2": 0.552407690974698, "union_cm2": 21.975161604195968, "vertices": 140015, "near_surface": 0.9985358711566618}
+/w/out/1545_patch_published/patches_P {"patches": 22, "patches_ge_1cm2": 20, "total_cm2": 31.967991789896637, "median_cm2": 1.2437900870619947, "max_cm2": 2.641607030040018, "union_cm2": 13.411037645652936, "vertices": 97742, "near_surface": 0.9958769004112868}
+/w/out/1545_patch_published/patches_T {"patches": 1000, "patches_ge_1cm2": 0, "total_cm2": 170.374615047608, "median_cm2": 0.14276750373480457, "max_cm2": 0.7453646377628512, "union_cm2": 94.90542529157018, "vertices": 546626, "near_surface": 0.99443}
+/w/out/1203_patch_default/patches_P {"patches": 0, "patches_ge_1cm2": 0, "total_cm2": 0.0, "median_cm2": 0, "max_cm2": 0}
+/w/out/1203_patch_default/patches_T {"patches": 1027, "patches_ge_1cm2": 0, "total_cm2": 42.0492890856484, "median_cm2": 0.022408762036821878, "max_cm2": 0.2763780449002793, "union_cm2": 28.211634743343545, "vertices": 153889, "near_surface": 0.9979335754992235}
+/w/out/1203_patch_published/patches_P {"patches": 23, "patches_ge_1cm2": 22, "total_cm2": 35.08997747697301, "median_cm2": 1.4046218655809026, "max_cm2": 2.874126096903602, "union_cm2": 24.384447142626637, "vertices": 108040, "near_surface": 0.9960570159200296}
+/w/out/1203_patch_published/patches_T {"patches": 1000, "patches_ge_1cm2": 0, "total_cm2": 170.1463414436987, "median_cm2": 0.12025535534295988, "max_cm2": 0.7059012882848568, "union_cm2": 104.80372316919964, "vertices": 546435, "near_surface": 0.99536}
+/w/out/1218_patch_default/patches_P {"patches": 0, "patches_ge_1cm2": 0, "total_cm2": 0.0, "median_cm2": 0, "max_cm2": 0}
+/w/out/1218_patch_default/patches_T {"patches": 1033, "patches_ge_1cm2": 0, "total_cm2": 31.985846497512732, "median_cm2": 0.017608019802808957, "max_cm2": 0.23993327806543113, "union_cm2": 21.55503496599107, "vertices": 138848, "near_surface": 0.9981202466005992}
+/w/out/1218_patch_published/patches_P {"patches": 12, "patches_ge_1cm2": 8, "total_cm2": 14.64382726923093, "median_cm2": 1.1114116931657372, "max_cm2": 1.754995729519253, "union_cm2": 11.312063688935508, "vertices": 52955, "near_surface": 0.9945991879898026}
+/w/out/1218_patch_published/patches_T {"patches": 1000, "patches_ge_1cm2": 0, "total_cm2": 159.51388405280395, "median_cm2": 0.13452014990619485, "max_cm2": 0.6409752797201722, "union_cm2": 95.52315277565539, "vertices": 598083, "near_surface": 0.993825}
+AFTER_DONE

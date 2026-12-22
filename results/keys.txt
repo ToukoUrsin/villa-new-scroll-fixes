@@ -1,0 +1,1 @@
+aws variables in the environment: 0; ~/.aws: none
